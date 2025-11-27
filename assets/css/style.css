@@ -1,0 +1,99 @@
+/* RESET */
+body, html {
+    margin: 0;
+    padding: 0;
+    background: #eef3ff;
+    font-family: "Poppins", sans-serif;
+}
+
+/* -----------------------------------
+   GRADIENT HEADER (Matches your image)
+-------------------------------------*/
+.gradient-header {
+    background: linear-gradient(135deg, #00c6ff, #2f60ff);
+    padding: 45px 25px 70px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    color: white;
+    text-align: center;
+}
+
+/* Title */
+.gradient-header h3 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* Subtitle */
+.gradient-header p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* Search bar */
+.search-box {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.search-input {
+    border-radius: 18px;
+    padding: 12px 18px;
+    border: none !important;
+    box-shadow: inset 4px 4px 12px #cfd7e8,
+                inset -4px -4px 12px #ffffff;
+    background: #eef3ff !important;
+}
+
+/* -----------------------------------
+   SECTION TITLES
+-------------------------------------*/
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+/* -----------------------------------
+   NEUMORPHIC PRODUCT CARDS
+-------------------------------------*/
+.neo-card {
+    height: 120px;
+    border-radius: 18px;
+    background: #eef3ff;
+    box-shadow: 8px 8px 20px rgba(0,0,0,0.1),
+                -8px -8px 20px rgba(255,255,255,0.5);
+}
+
+/* Hover animation */
+.neo-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+/* Placeholder animation (optional) */
+.placeholder {
+    background: #d4d9e5;
+    height: 18px;
+    border-radius: 5px;
+}
+
+
+.bottom-nav {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    background: #ffffff;
+    border-radius: 40px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.1);
+}
+
+.bottom-nav i {
+    font-size: 24px;
+    color: #5b6aff;
+}
